@@ -1,0 +1,72 @@
+{
+  "headlines": {
+    "main": "Novo Desenrola Brasil pode reduzir dívidas em até 90%",
+    "label": "STARTUP NEWS • FINANÇAS",
+    "final": "Consulte seu banco e canais oficiais"
+  },
+  "statistics": [
+    {
+      "value": "48x",
+      "label": "até 48 parcelas",
+      "detail": "renegociação em prestações"
+    },
+    {
+      "value": "1,99%",
+      "label": "juros até 1,99%",
+      "detail": "ao mês, conforme condições"
+    },
+    {
+      "value": "FGTS",
+      "label": "possibilidade de usar FGTS",
+      "detail": "apoio no acordo"
+    }
+  ],
+  "eligibility": [
+    "renda até 5 salários mínimos",
+    "dívidas bancárias",
+    "cartão",
+    "cheque especial"
+  ],
+  "warning": {
+    "title": "Cuidado com golpes",
+    "subtitle": "Use apenas canais oficiais"
+  },
+  "simulator": {
+    "title": "Simulador ajuda a estimar descontos e parcelas",
+    "originalDebt": "R$ 4.800",
+    "estimatedDiscount": "até 90%",
+    "installment": "48x estimadas",
+    "status": "prévia do acordo",
+    "panelTitle": "Painel de acordo",
+    "labels": {
+      "originalDebt": "Dívida original",
+      "estimatedDiscount": "Desconto estimado",
+      "installment": "Parcelamento"
+    }
+  },
+  "sources": {
+    "text": "Fontes: InfoMoney + Gov.br",
+    "links": [
+      "https://www.infomoney.com.br/minhas-financas/como-usa-simulador-do-novo-desenrola-brasil-disponivel-veja-passo-a-passo-de-como-usar/",
+      "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/novo-desenrola-brasil"
+    ]
+  },
+  "colors": {
+    "blue": "#0757ff",
+    "deepBlue": "#06163d",
+    "green": "#10d77a",
+    "yellow": "#ffd23f",
+    "white": "#ffffff",
+    "cyan": "#2ee9ff",
+    "alert": "#ffb000",
+    "danger": "#ff3864",
+    "glass": "rgba(255,255,255,0.12)"
+  },
+  "copy": {
+    "participationTitle": "Quem pode participar?",
+    "benefitsTitle": "Condições em destaque",
+    "simulatorKicker": "SIMULAÇÃO FINANCEIRA",
+    "ctaKicker": "PRÓXIMO PASSO",
+    "ctaSupport": "Evite intermediários. Confirme a oferta antes de fechar."
+  }
+}
