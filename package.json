@@ -1,0 +1,28 @@
+{
+  "name": "novo-desenrola-brasil-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vídeo vertical jornalístico em Remotion sobre o Novo Desenrola Brasil.",
+  "type": "module",
+  "scripts": {
+    "preview": "remotion preview src/index.ts",
+    "render": "remotion render src/index.ts VideoPrincipal out/video.mp4",
+    "build": "tsc --noEmit",
+    "clean": "rm -rf out"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.375",
+    "@remotion/renderer": "^4.0.375",
+    "remotion": "^4.0.375",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
